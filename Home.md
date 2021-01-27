@@ -1,1 +1,1 @@
-Welcome to the IGME470 wiki!
+# IGME-470 Blog
