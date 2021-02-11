@@ -1,5 +1,4 @@
 # Moarr Digital Ins and Outs
-![Arduino](https://people.rit.edu/cel1369/images/Moarr.jpg)
 
 ## Goal:
 ***
@@ -15,7 +14,7 @@ The final product achieved all goals set forth and expanded upon them with the d
 
 ## Code:
 ***
-`
+```
 const int switchPin = 2;     // Switch pin
 const int buttonPin = 3;     // Button pin
 const int ledPin1 =  6;      // LED pin 1
@@ -143,7 +142,7 @@ void result(bool win) {
     lightReset();
   }
 }
-`
+```
 
 ## Sources:
 ***
