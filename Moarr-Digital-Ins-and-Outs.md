@@ -1,5 +1,5 @@
 # Moarr Digital Ins and Outs
-![Arduino Board](https://people.rit.edu/cel1369/images/Moarr.jpg)
+https://people.rit.edu/cel1369/images/Moarr.jpg
 
 ## Goal:
 ***
