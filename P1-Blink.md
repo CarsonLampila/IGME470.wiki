@@ -22,6 +22,7 @@ While making my newest iteration of the project I made a discovery that when usi
 ## Final Product:
 ***
 ![Breadboard Side View](https://people.rit.edu/cel1369/images/P1Side.jpg)
+![Arduino Schematic](https://people.rit.edu/cel1369/images/P1BlinkSchematic.jpg)
 
 In the final iteration of my project I expanded upon my previous goal by adding an additional bulb and button. In this version the middle bulb is constantly the same light as that in the room as collected from the light detector. The left and right bulb also take in and initially portray the same light the room has. Users can use the switch to select either the left or right bulb, then use the left button to increase the bulb's light by five percent, in respect of the room's light, or the right button to decrease the bulb's light by five percent, in respect of the room's light. In this design the goal was for the user to be able to make independent iterations of the room's light and have a constant comparison to better perceive the changes they make.
 
