@@ -1,5 +1,6 @@
 # P1 Blink
 ![Breadboard Top View](https://people.rit.edu/cel1369/images/P1Top.jpg)
+
 [Watch it Here!](https://www.youtube.com/watch?v=sp6amvNAQ2M&ab_channel=CarsonLampila)
 
 ## Goal:
