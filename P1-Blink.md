@@ -1,0 +1,22 @@
+# P1 Blink
+![Breadboard Top View](https://people.rit.edu/cel1369/images/P1Top.jpg)
+
+## Goal:
+***
+My initial goal for this project was to create an expanded form of Simon Says. In this initial design there would be a 5x2 grid of lights. The game would function primarily like the normal game but have new avenues of increasing difficulty. Initially only the four rightmost lights would be used and as the player succeeded more of the left segments would be unlocked. In addition to this, there would be an additional challenge, lights would be either fully lit or partially lit and players would have to move a switch accordingly when reinputting the correct order of lights.
+
+However, this concept went quite poorly and I started over from scratch. 
+
+In my new concept I built upon one of our previous class projects of utilizing of a light detector. My goal was to transfer the data given from the light sensor to light a bulb to the same degree that the room was. Then duplicate that data on to the second light. Users could then increase or decrease the light of that bulb with respect to the light of the room by using a switch to dictate direction and a button press to confirm.
+
+## Final Product:
+***
+![Breadboard Side View](https://people.rit.edu/cel1369/images/P1Side.jpg)
+In the final iteration of my project I expanded upon my previous goal by adding an additional bulb and button. In this version the middle bulb is constantly the same light as that in the room as collected from the light detector. The left and right bulb also take in and initially portray the same light the room has. Users can use the switch to select either the left or right bulb, then use the left button to increase the bulb's light by five percent, in respect of the room's light, or the right button to decrease the bulb's light by five percent, in respect of the room's light. In this design the goal was for the user to be able to make independent iterations of the room's light and have a constant comparison to better perceive the changes they make.
+
+## Discoveries
+***
+![Old Arduino](https://people.rit.edu/cel1369/images/P1Old.jpg)
+In my first project I had finished wiring the bread board with the lights and controls and began programming. I was able to get each light to work in order and be able to alter the intensity of the light. I then began to program the randomized selection of light and I ran into an issue I would get an error where my device would not be recognized. I tried multiple different cables, ports, pcs, resetting, and disconnecting the Arduino from the breadboard to now avail. Luckily I had purchased a second Arduino in case something like this happened. I checked over my breadboard again to make sure the wiring was still correct and went out and bought a brand new cable to ensure that the previous wasn't at fault. I tested the second Arduino before putting it on the breadboard and it worked. I then placed the Arduino on the breadboard and it successfully connected. I then attempted to redownload my code so I could resume working. As soon as the download completed the same error resurfaced on the new Arduino. I went through the same checking process and I am unable to connect to the first or second Arduino in any way. After this unfortunate circumstance I decided to completely restart once I got a new Arduino to hopefully avoid the same situation from resurfacing.
+While making my newest iteration of the project I made a discovery that when using the DF Robot buttons a constant signal would be sent as long as the button was held, instead of only upon initial the depress.
+
