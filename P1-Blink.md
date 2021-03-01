@@ -24,7 +24,7 @@ While making my newest iteration of the project, I made a discovery that when us
 ![Breadboard Side View](https://people.rit.edu/cel1369/images/P1Side.jpg)
 ![Arduino Schematic](https://people.rit.edu/cel1369/images/P1BlinkSchematic.jpg)
 
-In the final iteration of my project I expanded upon my previous goal by adding an additional bulb and button. In this version, the middle bulb is constantly the same light as that in the room as collected from the light detector. The left and right bulb also take in and initially portray the same light of the room. Users can use the switch to select either the left or right bulb, then use the left button to increase the bulb's light by five percent, in respect of the room's light, or the right button to decrease the bulb's light by five percent, in respect of the room's light. In this design the goal was for the user to be able to make independent iterations of the room's light and have a constant comparison to better perceive the changes they make.
+In the final iteration of my project I expanded upon my previous goal by adding an additional bulb and button. In this version, the middle bulb is constantly the same light as that in the room as collected from the light detector. The left and right bulb also take in and initially portray the same light of the room. Users can use the switch to select either the left or right bulb, then use the left button to increase the bulb's light by twenty-five percent of the room's current light value, or the right button to decrease the bulb's light by twenty-five percent of the room's current light value. In this design the goal was for the user to be able to make independent iterations of the room's light and have a constant comparison to better perceive the changes they make.
 
 ## Code:
 ***
@@ -105,12 +105,11 @@ void loop() {
   // Right = Center + Right Change
   outputValueR = outputValue + changeR;
   
-  // Keep Left values 0-255
+  // Keep light values between 0-255
   if (outputValueL > 250)
     outputValueL = 255;
   else if (outputValueL < 5)
     outputValueL = 0;
-  // Keep Right values 0-255
   if (outputValueR > 250)
     outputValueR = 255;
   else if (outputValueR < 5)
@@ -147,7 +146,8 @@ int brightness() {
   
   // If Left Button Pressed + Wasn't pressed consecutively
   if (buttonState == HIGH && once1 == true) {
-    change += 10;
+    // Add to
+    change = 1;
     once1 = false;
   }
   // Left Button Released
@@ -157,7 +157,8 @@ int brightness() {
       
   // If Right Button Pressed + Wasn't pressed consecutively
   if (buttonState2 == HIGH && once2 == true) {
-    change -= 10;
+    // Subtract from
+    change = -1;
     once2 = false;
   }
   // Right Button Released
@@ -165,7 +166,8 @@ int brightness() {
     once2 = true;
   }
   
-  return change;
+  // Change brightness by +/- 25% of current room light
+  return (change * (outputValue * .25));
 }
 ```
 
